@@ -4,6 +4,12 @@
 
 # 👋 Hi, I'm Aby Shajan
 
+<p align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=AI+Engineer;Agentic+AI+Enthusiast;Hackathon+Winner;Building+AI+that+does+more+than+chat"/>
+
+</p>
+
 ### AI Engineer | Agentic AI | Full Stack AI
 
 **Building AI systems that understand, reason and act.**
@@ -179,6 +185,13 @@ An AI-powered intelligent risk assessment system designed to provide data-driven
 🎓 B.Tech in **Artificial Intelligence & Data Science**
 
 ---
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Abyyshajan&theme=tokyonight&no-frame=true&row=1&column=6"/>
+
+</div>
 
 # 📈 GitHub Analytics
 
